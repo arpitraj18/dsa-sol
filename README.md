@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/arpitraj18/dsa-sol/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/arpitraj18/dsa-sol/tree/master/0027-remove-element) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/arpitraj18/dsa-sol/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0169-majority-element](https://github.com/arpitraj18/dsa-sol/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/arpitraj18/dsa-sol/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/arpitraj18/dsa-sol/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/arpitraj18/dsa-sol/tree/master/0347-top-k-frequent-elements) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/arpitraj18/dsa-sol/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/arpitraj18/dsa-sol/tree/master/0016-3sum-closest) |
+| [0169-majority-element](https://github.com/arpitraj18/dsa-sol/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/arpitraj18/dsa-sol/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/arpitraj18/dsa-sol/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/arpitraj18/dsa-sol/tree/master/0347-top-k-frequent-elements) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/arpitraj18/dsa-sol/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/arpitraj18/dsa-sol/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/arpitraj18/dsa-sol/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0169-majority-element](https://github.com/arpitraj18/dsa-sol/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/arpitraj18/dsa-sol/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/arpitraj18/dsa-sol/tree/master/0424-longest-repeating-character-replacement) |
 | [0621-task-scheduler](https://github.com/arpitraj18/dsa-sol/tree/master/0621-task-scheduler) |
@@ -335,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/arpitraj18/dsa-sol/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/arpitraj18/dsa-sol/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/arpitraj18/dsa-sol/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/arpitraj18/dsa-sol/tree/master/0692-top-k-frequent-words) |
@@ -355,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/arpitraj18/dsa-sol/tree/master/0023-merge-k-sorted-lists) |
+| [0169-majority-element](https://github.com/arpitraj18/dsa-sol/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/arpitraj18/dsa-sol/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/arpitraj18/dsa-sol/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
@@ -398,4 +403,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/arpitraj18/dsa-sol/tree/master/0295-find-median-from-data-stream) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/arpitraj18/dsa-sol/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
