@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/arpitraj18/dsa-sol/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/arpitraj18/dsa-sol/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/arpitraj18/dsa-sol/tree/master/0215-kth-largest-element-in-an-array) |
+| [0229-majority-element-ii](https://github.com/arpitraj18/dsa-sol/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/arpitraj18/dsa-sol/tree/master/0347-top-k-frequent-elements) |
 | [0502-ipo](https://github.com/arpitraj18/dsa-sol/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/arpitraj18/dsa-sol/tree/master/0621-task-scheduler) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/arpitraj18/dsa-sol/tree/master/0016-3sum-closest) |
 | [0169-majority-element](https://github.com/arpitraj18/dsa-sol/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/arpitraj18/dsa-sol/tree/master/0215-kth-largest-element-in-an-array) |
+| [0229-majority-element-ii](https://github.com/arpitraj18/dsa-sol/tree/master/0229-majority-element-ii) |
 | [0295-find-median-from-data-stream](https://github.com/arpitraj18/dsa-sol/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/arpitraj18/dsa-sol/tree/master/0347-top-k-frequent-elements) |
 | [0502-ipo](https://github.com/arpitraj18/dsa-sol/tree/master/0502-ipo) |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/arpitraj18/dsa-sol/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/arpitraj18/dsa-sol/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0169-majority-element](https://github.com/arpitraj18/dsa-sol/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/arpitraj18/dsa-sol/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/arpitraj18/dsa-sol/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/arpitraj18/dsa-sol/tree/master/0424-longest-repeating-character-replacement) |
 | [0621-task-scheduler](https://github.com/arpitraj18/dsa-sol/tree/master/0621-task-scheduler) |
@@ -341,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/arpitraj18/dsa-sol/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/arpitraj18/dsa-sol/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/arpitraj18/dsa-sol/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/arpitraj18/dsa-sol/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/arpitraj18/dsa-sol/tree/master/0692-top-k-frequent-words) |
@@ -410,4 +414,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/arpitraj18/dsa-sol/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/arpitraj18/dsa-sol/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
